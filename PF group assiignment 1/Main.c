@@ -7,6 +7,7 @@
 #define MAX_TEXT 500
 #define MAX_TESTS 100
 
+
 struct TestResult {
     float wpm;
     float accuracy;
